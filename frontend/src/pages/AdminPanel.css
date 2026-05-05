@@ -1,0 +1,295 @@
+.admin-panel {
+  min-height: 100vh;
+  background: #f8f9fa;
+  padding: 60px 20px 40px 20px;
+  margin-top: 60px;
+}
+
+.admin-panel h1 {
+  color: #4b3668;
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.internship-form {
+  background: white;
+  padding: 28px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.internship-form h2 {
+  margin-bottom: 24px;
+  color: #333;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 16px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+  font-family: 'Inter', sans-serif;
+}
+
+.internship-form input,
+.internship-form textarea,
+.internship-form select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: 'Inter', sans-serif;
+  transition: border-color 0.2s ease;
+}
+
+.internship-form input:focus,
+.internship-form textarea:focus,
+.internship-form select:focus {
+  outline: none;
+  border-color: #14a89c;
+  box-shadow: 0 0 0 3px rgba(20, 168, 156, 0.1);
+}
+
+.internship-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+.submit-btn,
+.cancel-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.submit-btn {
+  background-color: #14a89c;
+  color: white;
+}
+
+.submit-btn:hover {
+  background-color: #118f85;
+}
+
+.cancel-btn {
+  background-color: #f0f0f0;
+  color: #333;
+  border: 1px solid #e0e0e0;
+}
+
+.cancel-btn:hover {
+  background-color: #e8e8e8;
+}
+
+.internship-form button {
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+  background-color: #14a89c;
+  color: white;
+}
+
+.internship-form button:hover:not(:disabled) {
+  background-color: #118f85;
+}
+
+.internship-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.internships-list {
+  background: white;
+  border-radius: 10px;
+  padding: 28px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.internships-list h2 {
+  margin-bottom: 24px;
+  color: #333;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 16px;
+}
+
+.internship-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border-left: 3px solid #f5c469;
+}
+
+.admin-internship-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  background: #f8f9fa;
+  border-radius: 6px;
+  margin-bottom: 12px;
+  border-left: 3px solid #f5c469;
+}
+
+.internship-info {
+  flex: 1;
+}
+
+.internship-info h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+  font-family: 'Inter', sans-serif;
+}
+
+.modes-group {
+  margin-bottom: 16px;
+}
+
+.modes-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  font-family: 'Inter', sans-serif;
+}
+
+.modes-checkbox {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  gap: 8px;
+}
+
+.modes-checkbox input[type="checkbox"] {
+  width: auto;
+  margin: 0;
+  cursor: pointer;
+}
+
+.modes-checkbox label {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.internship-info p {
+  font-size: 12px;
+  color: #999;
+  font-family: 'Inter', sans-serif;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: none;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.edit-btn {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.edit-btn:hover {
+  background-color: #bbdefb;
+}
+
+.delete-btn {
+  background-color: #ffebee;
+  color: #d32f2f;
+}
+
+.delete-btn:hover {
+  background-color: #ffcdd2;
+}
+
+.no-internships {
+  text-align: center;
+  color: #999;
+  padding: 40px 20px;
+  font-family: 'Inter', sans-serif;
+}
+
+@media (max-width: 768px) {
+  .internship-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .action-buttons {
+    margin-top: 12px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}

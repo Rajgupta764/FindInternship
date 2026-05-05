@@ -1,0 +1,135 @@
+.subscription {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #dcbbfc 0%, #e8d5ff 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px 40px 20px;
+  margin-top: 60px;
+}
+
+.subscription h1 {
+  color: #4b3668;
+  margin-bottom: 12px;
+  font-size: 32px;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+}
+
+.subscription > p {
+  color: #666;
+  margin-bottom: 40px;
+  font-size: 16px;
+  max-width: 600px;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+}
+
+.pricing-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  text-align: center;
+  max-width: 450px;
+  width: 100%;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.pricing-card h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 16px;
+  font-family: 'Inter', sans-serif;
+}
+
+.price {
+  font-size: 48px;
+  font-weight: 700;
+  color: #14a89c;
+  margin-bottom: 8px;
+  font-family: 'Inter', sans-serif;
+}
+
+.period {
+  color: #999;
+  margin-bottom: 28px;
+  font-family: 'Inter', sans-serif;
+}
+
+.features {
+  list-style: none;
+  margin-bottom: 28px;
+  text-align: left;
+}
+
+.features li {
+  padding: 10px 0;
+  font-size: 14px;
+  color: #666;
+  border-bottom: 1px solid #f0f0f0;
+  font-family: 'Inter', sans-serif;
+}
+
+.features li:last-child {
+  border-bottom: none;
+}
+
+.features li::before {
+  content: "✓ ";
+  color: #14a89c;
+  font-weight: 700;
+  margin-right: 8px;
+}
+
+.subscribe-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #14a89c;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.subscribe-btn:hover:not(:disabled) {
+  background-color: #118f85;
+}
+
+.subscribe-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.active-subscription {
+  margin-top: 20px;
+  padding: 12px;
+  background-color: #d4edda;
+  color: #155724;
+  border-radius: 6px;
+  font-size: 13px;
+  font-family: 'Inter', sans-serif;
+}
+
+@media (max-width: 768px) {
+  .subscription {
+    padding: 60px 20px 40px 20px;
+  }
+
+  .subscription h1 {
+    font-size: 24px;
+  }
+
+  .pricing-card {
+    padding: 30px 20px;
+  }
+
+  .price {
+    font-size: 36px;
+  }
+}

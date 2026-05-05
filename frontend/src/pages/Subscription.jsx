@@ -28,7 +28,7 @@ const Subscription = () => {
     }
 
     try {
-      const response = await axios.post('http://localhost:5000/api/payments/create-order');
+      const response = await axios.post('https://findinternship-eq1.onrender.com/api/payments/create-order');
       const order = response.data;
 
       if (!process.env.REACT_APP_RAZORPAY_KEY_ID) {
@@ -45,7 +45,7 @@ const Subscription = () => {
         description: '1 Month Subscription',
         order_id: order.id,
         handler: async (response) => {
-          const verifyResponse = await axios.post('http://localhost:5000/api/payments/verify', {
+          const verifyResponse = await axios.post('https://findinternship-eq1.onrender.com/api/payments/verify', {
             order_id: response.razorpay_order_id,
             payment_id: response.razorpay_payment_id,
             signature: response.razorpay_signature,

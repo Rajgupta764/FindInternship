@@ -14,7 +14,7 @@ const Dashboard = () => {
 
   const fetchApplications = async () => {
     try {
-      const response = await axios.get('http://localhost:5000/api/applications');
+      const response = await axios.get('https://findinternship-eq1.onrender.com/api/applications');
       setApplications(response.data);
     } catch (error) {
       console.error('Error fetching applications:', error);

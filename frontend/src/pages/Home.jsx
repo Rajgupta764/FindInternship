@@ -16,7 +16,7 @@ const Home = () => {
 
   const fetchInternships = async () => {
     try {
-      const response = await axios.get('http://localhost:5000/api/internships');
+      const response = await axios.get('https://findinternship-eq1.onrender.com/api/internships');
       setInternships(response.data);
     } catch (error) {
       console.error('Error fetching internships:', error);

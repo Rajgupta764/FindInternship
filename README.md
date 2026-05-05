@@ -192,7 +192,7 @@ npm install
 
 # Start the server
 node server.js
-# Server will run on http://localhost:5000
+# Server will run on https://findinternship-eq1.onrender.com
 ```
 
 ### Step 3: Frontend Setup
@@ -213,7 +213,7 @@ npm run dev
 Make a POST request to set up the first admin:
 
 ```bash
-curl -X POST http://localhost:5000/api/admin/setup \
+curl -X POST https://findinternship-eq1.onrender.com/api/admin/setup \
   -H "Content-Type: application/json" \
   -d '{
     "name": "Admin User",

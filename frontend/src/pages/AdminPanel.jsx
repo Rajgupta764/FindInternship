@@ -25,7 +25,7 @@ const AdminPanel = () => {
 
   const fetchInternships = async () => {
     try {
-      const response = await axios.get('http://localhost:5000/api/internships');
+      const response = await axios.get('https://findinternship-eq1.onrender.com/api/internships');
       setInternships(response.data);
     } catch (error) {
       console.error('Error fetching internships:', error);
@@ -37,10 +37,10 @@ const AdminPanel = () => {
     setLoading(true);
     try {
       if (editingId) {
-        await axios.put(`http://localhost:5000/api/admin/internships/${editingId}`, formData);
+        await axios.put(`https://findinternship-eq1.onrender.com/api/admin/internships/${editingId}`, formData);
         alert('Internship updated successfully');
       } else {
-        await axios.post('http://localhost:5000/api/admin/internships', formData);
+        await axios.post('https://findinternship-eq1.onrender.com/api/admin/internships', formData);
         alert('Internship posted successfully');
       }
       resetForm();
@@ -55,7 +55,7 @@ const AdminPanel = () => {
   const handleDelete = async (id) => {
     if (window.confirm('Are you sure you want to delete this internship?')) {
       try {
-        await axios.delete(`http://localhost:5000/api/admin/internships/${id}`);
+        await axios.delete(`https://findinternship-eq1.onrender.com/api/admin/internships/${id}`);
         alert('Internship deleted successfully');
         fetchInternships();
       } catch (error) {
